@@ -5,7 +5,7 @@ const path = require('path');
 const PORT = process.env.PORT || 8080;
 
 const server = http.createServer((req, res) => {
-  const filePath = path.join(__dirname, 'shk-demo-v2.html');
+  const filePath = path.join(__dirname, 'index.html');
   fs.readFile(filePath, (err, data) => {
     if (err) {
       res.writeHead(404);
